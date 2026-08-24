@@ -1,0 +1,16 @@
+# Build output
+bin/
+obj/
+
+# VS Code settings
+.vscode/
+
+# macOS
+.DS_Store
+
+# Environment / secrets
+.env
+
+# Embedded Speech models (do not publish)
+models/*
+!models/.gitkeep

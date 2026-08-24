@@ -1,0 +1,5 @@
+Microsoft
+Azure
+Visual Studio Code
+Copilot
+Cognitive Services
