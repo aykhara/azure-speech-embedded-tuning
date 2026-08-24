@@ -280,7 +280,7 @@ RECOGNIZED:  Deploy to Azure with Copilot
 
 ---
 
-# Accuracy Evaluation
+# Accuracy Tuning
 
 This sample makes it easy to compare recognition accuracy.
 
